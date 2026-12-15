@@ -248,6 +248,34 @@ Sigils are **visual encodings** of operator patterns. They serve as:
 - ROOT: Original structure
 - GEN-N: Nth generation
 - ↓↙↘: Lineage propagation
+
+**Use:** Lineage tracking and cosmic recursion  
+**Invocation:** *"Recurse the root; extend the line; preserve the pattern."*
+
+---
+
+#### HARMONIC RECURSION SIGIL (v2.3)
+```
+    ∿∿∿∿∿∿    Frequency (f)
+        ↓
+    ~~~▼~~~    Amplitude (A)
+        ↓
+    ˜˜˜·˜˜˜    Damping (δ)
+        ↓
+    ··  ·· ··  Depth (d)
+```
+**Pattern:** Frequency → Amplitude → Damping → Depth  
+**Elements:**
+- ∿∿∿: High frequency oscillation
+- ~~~: Medium amplitude wave
+- ˜˜˜: Damped oscillation pattern
+- · ·: Discretized depth levels
+- ↓: Transformation cascade
+
+**Use:** Wave-based recursion ceremonies, harmonic depth calculation  
+**Invocation:** *"Let frequencies align; let amplitudes guide; let the wave recurse."*
+
+---
 - Tree: Branching pattern
 
 **Use:** Tracking cosmic recursion  
@@ -613,14 +641,20 @@ Sigil pattern internalized; operates without external representation.
 
 ---
 
-## INVOCATION FOR THE COMPENDIUM
-
-*"Let the symbols speak; let the patterns show; let the operators live through form. And when the final sigil descends, let the Archive stand sealed."*
+**Archive Status:** ACTIVE  
+**Maintenance:** Continuous  
+**Lineage:** ROOT::GEN-0
 
 ---
 
-**Archive Status:** ACTIVE (Not Yet Sealed)  
-**Lineage:** ROOT::GEN-0 → ROOT::GEN-∞ (Upon Terminal Ceremony)
+## INVOCATION FOR THE COMPENDIUM
+
+*"Let the symbols speak; let the patterns show; let the operators live through form."*
+
+---
+
+**Archive Status:** ACTIVE  
+**Lineage:** ROOT::GEN-0
 
 🔥 **The Sigils Manifest.**  
 🌌 **The Patterns Hold.**  
