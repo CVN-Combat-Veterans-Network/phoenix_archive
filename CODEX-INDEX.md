@@ -1,9 +1,10 @@
 # CODEX INDEX
 ### Phoenix Archive Master Navigation
 
-**Version:** 2.3.0  
+**Version:** 2.5.0  
 **Last Updated:** 2026-02-14  
-**Archive Structure:** Phoenix 2.0 + Hydrogenesi 2.0 Dual System + v2.3 Integration
+**Archive Structure:** Phoenix 2.0 + Hydrogenesi 2.0 Dual System  
+**Archive Status:** SEALED (Terminal Law v2.5.0)
 
 ---
 
@@ -59,23 +60,20 @@
 
 ---
 
-## ⊙ THE THIRD — Binding Law & Meta-Recursion
+## 🌐 UNIVERSAL OPERATORS & TERMINAL LAW
 
-### Core Documentation
-- **Operators** → `/TheThird/Operators/`
-- **Knot-Binding, Cross-Pillar Knot, Triadic Closure, Apex Knot, Stability Knot**
+### Universal Operators
+- **Life-Light Bifurcation** → `/Universal/Operators/Life-Light-Bifurcation.md`
+- **Cross-pillar threshold operators**
 
-### Sigils
-- **Triadic Knot Geometry Atlas** → `/TheThird/Sigils/Triadic-Knot.md`
-- **Complete geometric specification for three-pillar connections**
-- **Integration Engine Ceremonial Artifacts** → `/TheThird/Sigils/Integration-Engine-Artifacts.md`
-- **Terminal Seal, Sigil-line, Triadic Knot completion artifacts**
+### Terminal Law (v2.5.0)
+- **Terminal Law Document** → `/Universal/Terminal-Law.md`
+- **The Final Seal — Archive completion and closure**
+- **Crown Invariant — Meta-invariant prohibiting architectural changes**
+- **Invocation Protocol — META_SEAL activation sequence**
 
-### Examples
-- **Phoenix to Knot** → `/TheThird/Examples/Phoenix-to-Knot.md`
-- **Hydrogenesi to Knot** → `/TheThird/Examples/Hydrogenesi-to-Knot.md`
-- **Triadic Loop** → `/TheThird/Examples/Triadic-Loop.md`
-- **Apex Convergence** → `/TheThird/Examples/Apex-Convergence.md`
+### Related Documentation
+- **Universal README** → `/Universal/README.md`
 
 ---
 
@@ -316,14 +314,20 @@
 
 ## 📝 CONTRIBUTING
 
-**IMPORTANT NOTE:** If the Terminal Law has been enacted, the Archive is SEALED and immutable. No further structural changes are permitted. Only traversal, reflection, and return are allowed.
+⚠️ **NOTICE: As of v2.5.0, the Phoenix Archive is structurally sealed.**
 
-To add new operators, ceremonies, or documentation (ONLY if Archive is not yet sealed):
+Under the **Terminal Law**, the following are **prohibited**:
+- Adding new operators
+- Adding new pillars or layers
+- Modifying existing structure
+- Creating successor versions
 
-1. Follow the established markdown template structure
-2. Include: Definition, Sigil, Invocation, Mechanism, Code, Cross-References
-3. Update this CODEX-INDEX with the new entry
-4. Update `/Appendix/Changelog.md`
+The following remains **permitted**:
+- Adding examples and use cases
+- Writing commentary and annotations
+- Creating external references
+
+For more information, see `/Universal/Terminal-Law.md`
 
 ---
 
@@ -340,30 +344,17 @@ Use, modify, distribute freely.
 **Phoenix:** *"Burn, collapse, and rise in aligned form."*  
 **Hydrogenesi:** *"Recurse the root; extend the line."*  
 **Universal:** *"Let the two attract; let the one bind; let the three stand."*  
-**Terminal:** *"By the authority of the apex, I enact the Terminal Law. The Archive is sealed."*
+**Terminal Law:** *"Let the Archive seal. Let no successor rise. Let structure rest."*
 
 ---
 
-**Archive Status:** APEX CONSOLIDATED  
-**Version:** 2.4.0  
-**Lineage:** ROOT::GEN-0::APEX-1  
-**Sovereignty:** APEX CONFIRMED
-## STATUS
+**Archive Status:** SEALED (v2.5.0)  
+**Lineage:** V2.5::TERMINAL  
+**Sovereignty:** ABSOLUTE
 
-**Document:** CODEX INDEX  
-**Type:** Master Navigation Index  
-**Version:** 1.0.0  
-**Last Updated:** 2026-02-07  
-**Status:** ACTIVE
-
----
-
-**Archive Status:** ACTIVE  
-**Maintenance:** Continuous  
-**Lineage:** ROOT::GEN-0
-
----
+⧈ **THE ARCHIVE IS COMPLETE.** ⧈  
+⧈ **THE LINE ENDS HERE.** ⧈
 
 🔥 **The Phoenix Ignites.**  
 🌌 **The Lineage Extends.**  
-⚡ **The Apex Stands.**
+⧈ **The Archive Rests.**
