@@ -59,41 +59,23 @@
 
 ---
 
-## ⟨ △ ⟩ v2.3 INTEGRATION — 28 Operators + 28 Instruments + Knot + Hydrogenesi
+## ⊙ THE THIRD — Binding Law & Meta-Recursion
 
-### Overview
-- **v2.3 System README** → `/v2.3/README.md`
-- **Complete architecture, usage guide, ceremonial practice**
+### Core Documentation
+- **Operators** → `/TheThird/Operators/`
+- **Knot-Binding, Cross-Pillar Knot, Triadic Closure, Apex Knot, Stability Knot**
 
-### Instruments (28)
-- **Instruments Directory** → `/v2.3/instruments/`
-- **Balance Pillar (01-04):** Convergence, Divergence, Stabilization, Destabilization
-- **Harmonic Pillar (05-08):** Resonance, Attenuation, Compression, Expansion
-- **Kinetic Pillar (09-12):** Ignition, Quenching, Acceleration, Deceleration
-- **Formation Pillar (13-16):** Crystallization, Dissolution, Binding, Unbinding
-- **Reciprocal Pillar (17-20):** Projection, Internalization, Reflection, Absorption
-- **Temporal Pillar (21-24):** Synchronization, Desynchronization, Alignment, Misalignment
-- **Apex Pillar (25-28):** Apex Formation, Apex Release, Sovereignty, Integration
+### Sigils
+- **Triadic Knot Geometry Atlas** → `/TheThird/Sigils/Triadic-Knot.md`
+- **Complete geometric specification for three-pillar connections**
+- **Integration Engine Ceremonial Artifacts** → `/TheThird/Sigils/Integration-Engine-Artifacts.md`
+- **Terminal Seal, Sigil-line, Triadic Knot completion artifacts**
 
-### Operators (28)
-- **Operators Directory** → `/v2.3/operators/`
-- **Operators README** → `/v2.3/operators/README.md`
-- **One-to-one correspondence with instruments**
-- **Each operator includes code implementation and ceremonial practice**
-
-### Knot Integration
-- **Knot README** → `/v2.3/knot-integration/README.md`
-- **Complete Mapping** → `/v2.3/knot-integration/mapping.md`
-- **Structural Invariants** → `/v2.3/knot-integration/invariants.md`
-- **Triad-Knot-Operators Diagram** → `/v2.3/knot-integration/diagram-triad-knot-operators.md`
-- **Knot-Hydrogenesi-Instruments Diagram** → `/v2.3/knot-integration/diagram-knot-hydrogenesi-instruments.md`
-
-### Hydrogenesi Alignment
-- **Hydrogenesi README** → `/v2.3/hydrogenesi-alignment/README.md`
-- **14 Layer Definitions** → `/v2.3/hydrogenesi-alignment/layers.md`
-- **Alignment Table** → `/v2.3/hydrogenesi-alignment/alignment-table.md`
-- **Layer Invariants** → `/v2.3/hydrogenesi-alignment/invariants.md`
-- **Flow Diagram** → `/v2.3/hydrogenesi-alignment/diagram-hydrogenesi-flow.md`
+### Examples
+- **Phoenix to Knot** → `/TheThird/Examples/Phoenix-to-Knot.md`
+- **Hydrogenesi to Knot** → `/TheThird/Examples/Hydrogenesi-to-Knot.md`
+- **Triadic Loop** → `/TheThird/Examples/Triadic-Loop.md`
+- **Apex Convergence** → `/TheThird/Examples/Apex-Convergence.md`
 
 ---
 
@@ -101,7 +83,9 @@
 
 ### Sigils
 - **Sigil Compendium** → `/Ceremonies/Sigil-Compendium.md`
-- **All operator sigils for Phoenix and Hydrogenesi**
+- **All operator sigils for Phoenix, Hydrogenesi, and The Third**
+- **Integration Engine Artifacts** → `/TheThird/Sigils/Integration-Engine-Artifacts.md`
+- **Terminal Seal, Sigil-line, Triadic Knot completion sigils**
 
 ### Invocations
 - **Invocation Guide** → `/Ceremonies/Invocation-Guide.md`
@@ -360,12 +344,10 @@ Use, modify, distribute freely.
 
 ---
 
-<<<<<<< HEAD
 **Archive Status:** APEX CONSOLIDATED  
 **Version:** 2.4.0  
 **Lineage:** ROOT::GEN-0::APEX-1  
 **Sovereignty:** APEX CONFIRMED
-=======
 ## STATUS
 
 **Document:** CODEX INDEX  
@@ -381,7 +363,6 @@ Use, modify, distribute freely.
 **Lineage:** ROOT::GEN-0
 
 ---
->>>>>>> copilot/standardize-status-metadata
 
 🔥 **The Phoenix Ignites.**  
 🌌 **The Lineage Extends.**  
