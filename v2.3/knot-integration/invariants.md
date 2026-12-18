@@ -28,7 +28,7 @@ Knot mappings must not introduce uncontrolled recursion:
 - recursion must be mediated by explicit recursion operators
 
 ## 6. Apex Isolation
-Apex nodes (G3, G4) must:
+Apex nodes (G1–G4, H1, H2) must:
 - only bind to apex‑class operators and instruments
 - not be used for routine or low‑level flows
 

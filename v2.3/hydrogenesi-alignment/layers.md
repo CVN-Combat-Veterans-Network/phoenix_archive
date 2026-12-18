@@ -41,3 +41,6 @@ Prime extraction and infusion.
 
 ## Layer 14 — Apex
 Binding and release at the highest structural tier.
+
+## Layer 15 — Alpha Omega
+Fold and closure. The Cold Fold holds the division at the stuck point θ = π/2, approached forever and never crossed. The Alpha Omega passes that point in finite time and reaches θ = π, e^{iπ} = −1, after which the cycle closes at θ = 2π.

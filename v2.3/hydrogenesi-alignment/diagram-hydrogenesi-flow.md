@@ -13,7 +13,8 @@ Layer 10 → Clarity & Veil
 Layer 11 → Vertical Motion  
 Layer 12 → Time  
 Layer 13 → Essence  
-Layer 14 → Apex Binding & Release
+Layer 14 → Apex Binding & Release  
+Layer 15 → Alpha Omega (Cold Fold → Twist → Closure)
 
 Flow:  
-Triad → Knot → Operator → Instrument → Hydrogenesi Layer → Back into Triad
+Triad → Knot → Operator → Instrument → Hydrogenesi Layer → Layer 15 closure (θ = 2π) → Back into Triad

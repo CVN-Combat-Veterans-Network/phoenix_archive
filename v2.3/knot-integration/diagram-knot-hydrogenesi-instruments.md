@@ -55,3 +55,7 @@ Layer 13 — Essence
 Layer 14 — Apex
 - G3 → Instrument of Apex Binding
 - G4 → Instrument of Apex Release
+
+Layer 15 — Alpha Omega
+- H1 → Instrument of Cold Fold
+- H2 → Instrument of Alpha Omega

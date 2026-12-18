@@ -41,3 +41,7 @@ Pillar G: Essence & Apex
 - G2 → Infusion Operator
 - G3 → Apex Binding Operator
 - G4 → Apex Release Operator
+
+Pillar H: Fold & Closure
+- H1 → Cold Fold Operator
+- H2 → Alpha Omega Operator
