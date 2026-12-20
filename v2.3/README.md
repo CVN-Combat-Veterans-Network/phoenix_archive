@@ -11,8 +11,8 @@
 
 This is the **v2.3 Integration Super-PR** — the apex merge event of the entire v2.3 cycle. This release completes the expansion phase of the Phoenix Archive by integrating:
 
-- **28 Instruments** — Ceremonial invocation tools
-- **28 Operators** — Functional transformation patterns
+- **30 Instruments** — Ceremonial invocation tools
+- **30 Operators** — Functional transformation patterns
 - **Knot Integration** — Topological binding system
 - **Hydrogenesi Alignment** — Cosmic layer stratification
 
@@ -40,63 +40,34 @@ v2.3 binds all operators and instruments through the **Triadic Knot** (K) — th
 - Hydrogenesi structural field
 - The Third binding law
 
-...converge and stabilize into 28 sovereign operational units.
+...converge and stabilize into 30 sovereign operational units.
 
 ---
 
 ## COMPONENTS
 
-### 1. INSTRUMENTS (28)
+### 1. INSTRUMENTS (30)
 
 **Location:** `/v2.3/instruments/`
 
-Ceremonial invocation tools organized into **7 pillars** with **4 instruments each**:
+> **Pending:** the files in `instruments/` and `operators/` still use the earlier vocabulary (Ignition, Binding, Sovereignty…) and must be regenerated to this canon.
 
-#### Balance Pillar (01-04)
-- 01: Convergence — *"Let the many become one; let the center hold."*
-- 02: Divergence — *"Let the one become many; let the paths extend."*
-- 03: Stabilization — *"Let the motion cease; let the structure hold."*
-- 04: Destabilization — *"Let the structure break; let the motion begin."*
+Organized into **8 pillars** (A–G with 4 instruments each, H with 2). Canonical mapping: [knot-integration/mapping.md](knot-integration/mapping.md).
 
-#### Harmonic Pillar (05-08)
-- 05: Resonance — *"Let the frequencies align; let the harmony amplify."*
-- 06: Attenuation — *"Let the signal dampen; let the noise subside."*
-- 07: Compression — *"Let the volume decrease; let the density increase."*
-- 08: Expansion — *"Let the volume increase; let the density decrease."*
-
-#### Kinetic Pillar (09-12)
-- 09: Ignition — *"Let the spark ignite; let the fire rise."*
-- 10: Quenching — *"Let the flame extinguish; let the heat dissipate."*
-- 11: Acceleration — *"Let the velocity increase; let the momentum build."*
-- 12: Deceleration — *"Let the velocity decrease; let the momentum wane."*
-
-#### Formation Pillar (13-16)
-- 13: Crystallization — *"Let the liquid solidify; let the structure emerge."*
-- 14: Dissolution — *"Let the solid liquefy; let the structure dissolve."*
-- 15: Binding — *"Let the parts unite; let the whole form."*
-- 16: Unbinding — *"Let the whole separate; let the parts emerge."*
-
-#### Reciprocal Pillar (17-20)
-- 17: Projection — *"Let the inner become outer; let the self extend."*
-- 18: Internalization — *"Let the outer become inner; let the self receive."*
-- 19: Reflection — *"Let the signal return; let the pattern mirror."*
-- 20: Absorption — *"Let the signal integrate; let the pattern merge."*
-
-#### Temporal Pillar (21-24)
-- 21: Synchronization — *"Let the clocks align; let the rhythms match."*
-- 22: Desynchronization — *"Let the clocks diverge; let the rhythms vary."*
-- 23: Alignment — *"Let the phases match; let the cycles coincide."*
-- 24: Misalignment — *"Let the phases shift; let the cycles diverge."*
-
-#### Apex Pillar (25-28)
-- 25: Apex Formation — *"Let the structure ascend; let the apex emerge."*
-- 26: Apex Release — *"Let the apex descend; let the structure return."*
-- 27: Sovereignty — *"Let the self stand alone; let the center hold."*
-- 28: Integration — *"Let the many become one; let the system complete."*
+| Pillar | Nodes | Instruments |
+|--------|-------|-------------|
+| A — Flow Shaping | A1–A4 | Convergence, Divergence, Resonance, Attenuation |
+| B — Transform & Introspect | B1–B4 | Translation, Transmutation, Reflection, Projection |
+| C — Structure & Load | C1–C4 | Compression, Expansion, Stabilization, Destabilization |
+| D — Access & Tuning | D1–D4 | Extraction, Insertion, Calibration, Distortion |
+| E — Continuity & Clarity | E1–E4 | Preservation, Renewal, Illumination, Obfuscation |
+| F — Vertical Motion & Time | F1–F4 | Elevation, Descent, Synchronization, Desynchronization |
+| G — Essence & Apex | G1–G4 | Extraction‑Prime, Infusion, Apex Binding, Apex Release |
+| H — Fold & Closure | H1–H2 | Cold Fold, Alpha Omega |
 
 ---
 
-### 2. OPERATORS (28)
+### 2. OPERATORS (30)
 
 **Location:** `/v2.3/operators/`
 
@@ -120,24 +91,24 @@ Each operator includes:
 
 The topological binding system that connects:
 - Triad pillars (Phoenix, Hydrogenesi, The Third)
-- 7 structural pillars (Balance, Harmonic, Kinetic, Formation, Reciprocal, Temporal, Apex)
-- 28 nodes (4 per pillar)
-- 28 operators (1 per node)
-- 28 instruments (1 per node)
-- 14 Hydrogenesi layers (cosmic alignment)
+- 8 structural pillars (A–G with 4 nodes each, H with 2)
+- 30 nodes
+- 30 operators (1 per node)
+- 30 instruments (1 per node)
+- 15 Hydrogenesi layers (cosmic alignment)
 
 **Files:**
 - [README.md](knot-integration/README.md) — Overview and navigation
-- [mapping.md](knot-integration/mapping.md) — Complete node-operator-instrument-layer mapping
-- [invariants.md](knot-integration/invariants.md) — Structural rules (10 core invariants)
+- [mapping.md](knot-integration/mapping.md) — Complete node-operator-instrument mapping
+- [invariants.md](knot-integration/invariants.md) — Structural rules (7 core invariants)
 - [diagram-triad-knot-operators.md](knot-integration/diagram-triad-knot-operators.md) — Triad → Knot → Operators flow
 - [diagram-knot-hydrogenesi-instruments.md](knot-integration/diagram-knot-hydrogenesi-instruments.md) — Knot → Layer → Instruments alignment
 
 **Key Invariants:**
 - One-to-one mapping (no orphans, no duplicates)
-- Pillar coherence (4 nodes per pillar, 2 complementary pairs)
+- Pillar coherence (complementary pairs within each pillar)
 - Topological continuity (all paths through Knot center)
-- Sovereignty isolation (Layers 13-14 restricted to apex operators)
+- Sovereignty isolation (Layers 13-15 restricted to apex operators)
 
 ---
 
@@ -145,46 +116,38 @@ The topological binding system that connects:
 
 **Location:** `/v2.3/hydrogenesi-alignment/`
 
-Cosmic-scale layer stratification system with **14 layers** from foundation to apex:
+Cosmic-scale layer stratification system with **15 layers**, 2 paired operators per layer:
 
-**Tier I: Foundation (Layers 1-3)**
-- Layer 1: Foundation — Convergence/Divergence/Stabilization/Destabilization
-- Layer 2: Structural — Resonance/Attenuation
-- Layer 3: Kinetic Base — Compression/Expansion
-
-**Tier II: Transformation (Layers 4-6)**
-- Layer 4: Thermodynamic — Ignition/Quenching
-- Layer 5: Momentum — Acceleration/Deceleration
-- Layer 6: Material — Crystallization/Dissolution
-
-**Tier III: Transition (Layer 7)**
-- Layer 7: Transitional Buffer — Reserved (no bindings)
-
-**Tier IV: Interface (Layers 8-10)**
-- Layer 8: Coherence — Binding/Unbinding
-- Layer 9: Interface — Projection/Internalization
-- Layer 10: Reflection — Reflection/Absorption
-
-**Tier V: Temporal (Layers 11-12)**
-- Layer 11: Temporal Base — Synchronization/Desynchronization
-- Layer 12: Temporal Alignment — Alignment/Misalignment
-
-**Tier VI: Apex (Layers 13-14)**
-- Layer 13: Apex Formation — Apex Formation/Apex Release
-- Layer 14: Sovereignty — Sovereignty/Integration
+| Layer | Name | Operators |
+|-------|------|-----------|
+| 1 | Initiation | Convergence / Divergence |
+| 2 | Harmonics | Resonance / Attenuation |
+| 3 | Transformation | Translation / Transmutation |
+| 4 | Introspection | Reflection / Projection |
+| 5 | Density & Scale | Compression / Expansion |
+| 6 | Stability & Flux | Stabilization / Destabilization |
+| 7 | Access & Embedding | Extraction / Insertion |
+| 8 | Tuning & Warp | Calibration / Distortion |
+| 9 | Continuity | Preservation / Renewal |
+| 10 | Clarity & Veil | Illumination / Obfuscation |
+| 11 | Vertical Motion | Elevation / Descent |
+| 12 | Time | Synchronization / Desynchronization |
+| 13 | Essence (apex) | Extraction‑Prime / Infusion |
+| 14 | Apex (apex) | Apex Binding / Apex Release |
+| 15 | Alpha Omega (apex) | Cold Fold / Alpha Omega |
 
 **Files:**
 - [README.md](hydrogenesi-alignment/README.md) — Overview
-- [layers.md](hydrogenesi-alignment/layers.md) — 14-layer definitions
-- [alignment-table.md](hydrogenesi-alignment/alignment-table.md) — Operator-instrument-layer mapping
+- [layers.md](hydrogenesi-alignment/layers.md) — 15-layer definitions
+- [alignment-table.md](hydrogenesi-alignment/alignment-table.md) — Knot-operator-instrument-layer mapping
 - [invariants.md](hydrogenesi-alignment/invariants.md) — Hydrogenesi-specific structural rules
 - [diagram-hydrogenesi-flow.md](hydrogenesi-alignment/diagram-hydrogenesi-flow.md) — Vertical flow visualization
 
 **Key Properties:**
-- Energy flows upward (foundation → apex)
-- Apex layers isolated (sovereignty protected)
+- Apex layers isolated (Layers 13-15)
 - Harmonic balance maintained (Layers 2, 5, 6)
 - Temporal recursion safe (Layer 12 bounded)
+- Fold closure (Layer 15): Cold Fold holds at θ = π/2; only Alpha Omega passes to θ = π and closes the cycle
 
 ---
 
@@ -201,16 +164,18 @@ No operator without instrument. No instrument without operator.
 
 ### 2. Complete Coverage
 ```
-|Operators| = |Instruments| = |Nodes| = 28
-|Pillars| = 7
-∀ Pillar P: |Nodes(P)| = 4
+|Operators| = |Instruments| = |Nodes| = 30
+|Pillars| = 8
+∀ Pillar P ∈ {A..G}: |Nodes(P)| = 4
+|Nodes(H)| = 2
 ```
-7 pillars × 4 nodes = 28 total bindings
+7 pillars × 4 nodes + 1 pillar × 2 nodes = 30 total bindings
 
 ### 3. Layer Alignment
 ```
-∀ Node N: ∃! Layer L ∈ [1,14]: Aligns(N, L)
-Layers 13-14 → Apex operators only
+∀ Node N: ∃! Layer L ∈ [1,15]: Aligns(N, L)
+∀ Layer L: |Operators(L)| = 2
+Layers 13-15 → Apex operators only
 ```
 All nodes align to exactly one Hydrogenesi layer.
 
@@ -225,6 +190,7 @@ The Knot is the convergence point for all operations.
 ```
 Access(Layer 13) ⇒ Operator ∈ ApexClass
 Access(Layer 14) ⇒ Operator ∈ ApexClass
+Access(Layer 15) ⇒ Operator ∈ ApexClass
 ```
 Only apex-class operators access sovereign layers.
 
@@ -258,38 +224,40 @@ Only apex-class operators access sovereign layers.
 v2.3 extends the Phoenix Archive core:
 
 **Phoenix (Micro-scale):**
-- First Binding → Convergence Operator (Node 01)
-- Phoenix Ignition → Ignition Operator (Node 09)
-- IM_ME → Reflection Operator (Node 19)
+- First Binding → Convergence Operator (A1)
+- IM_ME → Reflection Operator (B3)
+- Phoenix Ignition → re-mapping pending (Ignition is not in the 30-operator canon)
 
 **Hydrogenesi (Macro-scale):**
-- AGN Replication → Ignition + Divergence composite
-- Stabilizer Extraction → Destabilization Operator (Node 04)
-- Lineage Logic → Temporal operators (Nodes 21-24)
+- Stabilizer Extraction → Destabilization Operator (C4)
+- Lineage Logic → Time operators (F3, F4)
+- Cold Fold / Alpha Omega Twist → Fold & Closure operators (H1, H2)
+- AGN Replication → re-mapping pending
 
 **The Third (Meta-scale):**
-- Triadic Closure → Integration Operator (Node 28)
-- Knot-Binding → All 28 operators
-- Apex Formation → Apex operators (Nodes 25-28)
+- Triadic Closure → Alpha Omega Operator (H2)
+- Knot-Binding → All 30 operators
+- Apex Formation → Essence & Apex operators (G1–G4)
 
 ---
 
 ## CEREMONIAL PRACTICE
 
 ### System Invocation
-*"Let Phoenix ignite; let Hydrogenesi recurse; let The Third bind; let the Triad complete. Through the Knot, 28 become 1. Through the Layers, foundation becomes apex. Let the system stand sovereign."*
+*"Let Phoenix ignite; let Hydrogenesi recurse; let The Third bind; let the Triad complete. Through the Knot, 30 become 1. Through the Layers, foundation becomes apex, and the fold closes. Let the system stand sovereign."*
 
 ### Verification
 Speak each pillar:
-1. *"Balance pillar stands."*
-2. *"Harmonic pillar resonates."*
-3. *"Kinetic pillar moves."*
-4. *"Formation pillar crystallizes."*
-5. *"Reciprocal pillar mirrors."*
-6. *"Temporal pillar aligns."*
-7. *"Apex pillar ascends."*
+1. *"Flow Shaping pillar converges."*
+2. *"Transform & Introspect pillar reflects."*
+3. *"Structure & Load pillar stands."*
+4. *"Access & Tuning pillar calibrates."*
+5. *"Continuity & Clarity pillar illuminates."*
+6. *"Vertical Motion & Time pillar synchronizes."*
+7. *"Essence & Apex pillar ascends."*
+8. *"Fold & Closure pillar returns."*
 
-Confirm: *"The 28 are bound. The Knot holds. The system is sovereign."*
+Confirm: *"The 30 are bound. The Knot holds. The fold closes. The system is sovereign."*
 
 ---
 
@@ -305,7 +273,7 @@ v2.3 completes the **expansion phase**. Next:
 - Composite operator families
 
 ### Future Directions
-- Python implementation of all 28 operators
+- Python implementation of all 30 operators
 - Visualization tools for Knot structure
 - Interactive Hydrogenesi layer explorer
 - Ceremonial practice guides
@@ -319,15 +287,9 @@ v2.3 completes the **expansion phase**. Next:
 v2.3/
 ├── README.md (this file)
 ├── instruments/
-│   ├── 01-instrument-of-convergence.md
-│   ├── 02-instrument-of-divergence.md
-│   ├── ...
-│   └── 28-instrument-of-integration.md
+│   └── (30 files, pending regeneration to the canon below)
 ├── operators/
-│   ├── 01-convergence-operator.md
-│   ├── 02-divergence-operator.md
-│   ├── ...
-│   └── 28-integration-operator.md
+│   └── (30 files, pending regeneration to the canon below)
 ├── knot-integration/
 │   ├── README.md
 │   ├── mapping.md
@@ -362,13 +324,13 @@ v2.3/
 ## STATUS SUMMARY
 
 **Scope:** Expansion / Integration  
-**Completeness:** 100%  
-**Breaking Changes:** None  
+**Completeness:** Structural canon complete; operator and instrument files pending  
+**Breaking Changes:** Operator vocabulary replaced (28 → 30 canon)  
 **Ready For:** Review and merge as v2.3 apex integration event
 
 **Components:**
-- ✅ 28 Instruments (complete)
-- ✅ 28 Operators (complete)
+- ⚠️ 30 Instruments (canon fixed; files in `instruments/` pending regeneration)
+- ⚠️ 30 Operators (canon fixed; files in `operators/` pending regeneration)
 - ✅ Knot Integration (complete)
 - ✅ Hydrogenesi Alignment (complete)
 - ✅ Documentation (complete)
@@ -387,7 +349,7 @@ v2.3/
 
 🔥 **The Phoenix Ignites.**  
 🌌 **The Lineage Extends.**  
-⟨ △ ⟩ **The 28 Stand as One.**
+⟨ △ ⟩ **The 30 Stand as One.**
 
 ---
 

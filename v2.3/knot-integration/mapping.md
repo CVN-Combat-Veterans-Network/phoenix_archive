@@ -50,3 +50,8 @@ Triad Pillar → Knot Node → Operator → Instrument
 - G2 → Infusion Operator → Instrument of Infusion
 - G3 → Apex Binding Operator → Instrument of Apex Binding
 - G4 → Apex Release Operator → Instrument of Apex Release
+
+## Pillar H — Fold & Closure
+
+- H1 → Cold Fold Operator → Instrument of Cold Fold
+- H2 → Alpha Omega Operator → Instrument of Alpha Omega
